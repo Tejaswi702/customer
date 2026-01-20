@@ -89,3 +89,16 @@
     width: 90%;
   }
 }
+/* GOOGLE BUTTON */
+.google-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.google-icon {
+  width: 18px;
+  height: 18px;
+}
+
