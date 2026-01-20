@@ -14,7 +14,7 @@ function ForgotPassword() {
     setLoading(true);
 
     const { error } = await supabase.auth.resetPasswordForEmail(email, {
-      redirectTo: "https://customers-app-eight.vercel.app/reset-password",
+      redirectTo: "https://customer-neon.vercel.app/reset-password",
     });
 
     setLoading(false);
